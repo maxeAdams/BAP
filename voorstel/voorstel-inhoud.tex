@@ -17,6 +17,7 @@ Dagelijkse communicatie bevat veel figuratieve, indirecte en dubbelzinnige formu
     In welke mate ondersteunt een NLP-gebaseerde browserextensie, die figuratieve en dubbelzinnige passages in Nederlandse teksten herschrijft naar expliciete en letterlijke taal, het begrip en de gebruikservaring van volwassenen met autisme?
 \end{hoofdvraag}
 
+\paragraph{Deelvragen probleemdomein}
 \begin{deelP}
     \begin{enumerate}
         \item Welke soorten figuratieve, indirecte of dubbelzinnige taal komen voor in Nederlandse e-mails, werkcommunicatie, lesmateriaal en administratieve documenten?
@@ -26,6 +27,7 @@ Dagelijkse communicatie bevat veel figuratieve, indirecte en dubbelzinnige formu
     \end{enumerate}
 \end{deelP}
 
+\paragraph{Deelvragen oplossingsdomein}
 \begin{deelO}
     \begin{enumerate}
         \item Hoe kan een NLP-pipeline figuratieve en dubbelzinnige fragmenten in Nederlandse teksten detecteren en herschrijven naar letterlijke taal?
@@ -47,9 +49,9 @@ Het eindresultaat is een proof-of-concept van een browserextensie met detectie, 
 
 \subsection{Probleemdomein: figuurlijke taal en autisme}
 
-Figuurlijke taal omvat onder meer idiomen, metaforen, ironie en overdrijving. Wat deze vormen gemeen hebben, is dat de bedoelde betekenis niet rechtstreeks uit de letterlijke woorden volgt en vaak een inferentie op basis van de context vraagt \autocite{VulchanovaVulchanov2022}. Een meta-analyse van \textcite{Kalandadze2018} toont gemiddeld medium tot grote groepsverschillen in het begrijpen van metaforen tussen personen met en zonder autisme, maar benadrukt de heterogeniteit tussen studies. Een deel van die variatie hangt samen met taalvaardigheid en met het taakformaat: bij vergelijkbare taalvaardigheid verdwijnen de verschillen in verschillende studies grotendeels \autocite{OShea2026}. Het probleem is dus niet universeel, maar speelt bij sommige personen in bepaalde situaties.
+Figuurlijke taal bestaat onder meer uit idiomen, metaforen, ironie en overdrijving. Wat deze concepten gemeen hebben, is dat de bedoelde betekenis niet rechtstreeks uit de letterlijke woorden volgt en vaak een inferentie op basis van de context vraagt \autocite{VulchanovaVulchanov2022}. Een meta-analyse van \textcite{Kalandadze2018} toont voor metaforen gemiddeld medium tot grote groepsverschillen (Hedges' g = -0,72) tussen personen met en zonder autisme, maar benadrukt de heterogeniteit tussen studies. Een deel van die variatie hangt samen met taalvaardigheid en met het taakformaat: bij vergelijkbare taalvaardigheid verdwijnen de verschillen in verschillende studies grotendeels \autocite{Kalandadze2018,OShea2026}. Het probleem is dus niet universeel, maar speelt bij sommige personen in bepaalde situaties.
 
-Ook als het eindantwoord correct is, kan de verwerking meer inspanning vragen. In een eyetrackingstudie met 18 volwassenen met autisme en 22 controles begrepen beide groepen nieuwe metaforen even nauwkeurig, maar de groep met autisme reageerde ongeveer 800 ms trager en bleef langer naar de letterlijke afbeelding kijken, wat wijst op moeite om de letterlijke lezing los te laten \autocite{OShea2026}. Dat pleit ervoor om in dit onderzoek naast begripsscores ook leestijd of reactietijd te meten. Daarnaast bleken bij jongeren met hoogfunctionerend autisme culturele idiomen moeilijker dan idiomen die op lichamelijke ervaring steunen, en speelde de presentatiemodaliteit mee \autocite{Chahboun2016}. Dat is een argument om de testteksten te variëren in type figuurlijke taal.
+Ook als het eindantwoord correct is, kan de verwerking meer inspanning vragen. In een eyetrackingstudie met 18 volwassenen met autisme en 22 controles begrepen beide groepen nieuwe metaforen even nauwkeurig, maar de groep met autisme reageerde ongeveer 800 ms trager en bleef langer naar de letterlijke afbeelding kijken, wat wijst op moeite om de letterlijke lezing los te laten \autocite{OShea2026}. Dat pleit ervoor om in dit onderzoek naast begripsscores ook leestijd of reactietijd te meten. Daarnaast bleken bij kinderen en jongvolwassenen met hoogfunctionerend autisme culturele idiomen moeilijker dan idiomen die op lichamelijke ervaring steunen, en speelde de presentatiemodaliteit mee \autocite{Chahboun2016}. Dat is een argument om de testteksten te variëren in type figuurlijke taal.
 
 Bij het ontwerp van de interface zijn de AASPIRE-richtlijnen voor webtoegankelijkheid voor autistische gebruikers relevant \autocite{Raymaker2019}. Het onderzoek op dit domein gaat grotendeels over kinderen, jongeren of Engelstalige proefpersonen. Voor Nederlandstalige volwassenen in dagelijkse teksten zoals e-mails en administratieve brieven bleef ik geen directe evaluaties tegenkomen. Dat gat motiveert de deelvragen over het probleemdomein.
 
@@ -67,17 +69,49 @@ Dit onderzoek combineert die lijnen: Nederlandstalige detectie en letterlijke he
 \section{Methodologie}%
 \label{sec:methodologie}
 
-Hier beschrijf je hoe je van plan bent het onderzoek te voeren. Welke onderzoekstechniek ga je toepassen om elk van je onderzoeksvragen te beantwoorden? Gebruik je hiervoor literatuurstudie, interviews met belanghebbenden (bv.~voor requirements-analyse), experimenten, simulaties, vergelijkende studie, risico-analyse, PoC, \ldots?
+Dit onderzoek is een proof-of-concept met een iteratief ontwikkeltraject en een experimentele evaluatie. De aanpak doorloopt de vaste stappen van dit type onderzoek: literatuurstudie en corpusanalyse, behoefteanalyse, ontwerp en implementatie, evaluatie en rapportering. Elke deelvraag wordt aan een expliciete methode gekoppeld, zodat de resultaten objectief en meetbaar zijn. Er wordt geen enquête gebruikt; in plaats daarvan komen interviews, een focusgroep, taakobservatie en een gecontroleerd experiment aan bod.
 
-Valt je onderwerp onder één van de typische soorten bachelorproeven die besproken zijn in de lessen Research Methods (bv.\ vergelijkende studie of risico-analyse)? Zorg er dan ook voor dat we duidelijk de verschillende stappen terug vinden die we verwachten in dit soort onderzoek!
+\subsection{Fase 1: Literatuurstudie en corpusanalyse (P1, P4)}
 
-Vermijd onderzoekstechnieken die geen objectieve, meetbare resultaten kunnen opleveren. Enquêtes, bijvoorbeeld, zijn voor een bachelorproef informatica meestal \textbf{niet geschikt}. De antwoorden zijn eerder meningen dan feiten en in de praktijk blijkt het ook bijzonder moeilijk om voldoende respondenten te vinden. Studenten die een enquête willen voeren, hebben meestal ook geen goede definitie van de populatie, waardoor ook niet kan aangetoond worden dat eventuele resultaten representatief zijn.
+Om de soorten figuratieve, indirecte en dubbelzinnige taal in Nederlandse teksten in kaart te brengen (P1), combineer ik de literatuurstudie met een corpusanalyse. Ik verzamel een representatieve set Nederlandstalige teksten uit de Vlaamse context: werkmails, schoolmails, lesmateriaal en administratieve brieven. Die teksten codeer ik per taalverschijnsel (idioom, metafoor, ironie, overdrijving, indirect verzoek, dubbelzinnigheid). Het resultaat is een geannoteerde voorbeeldset die zowel als ontwerpbasis als als testmateriaal dient.
 
-Uit dit onderdeel moet duidelijk naar voor komen dat je bachelorproef ook technisch voldoen\-de diepgang zal bevatten. Het zou niet kloppen als een bachelorproef informatica ook door bv.\ een student marketing zou kunnen uitgevoerd worden.
+Voor P4 vergelijk ik bestaande hulpmiddelen, met Open Book als dichtstbijzijnde referentie, op functionaliteit en aansluiting bij de Nederlandse context. Deliverable: een geannoteerde testset en een vergelijkingstabel van bestaande tools.
 
-Je beschrijft ook al welke tools (hardware, software, diensten, \ldots) je denkt hiervoor te gebruiken of te ontwikkelen.
+\subsection{Fase 2: Behoefteanalyse bij de doelgroep (P2, P3)}
 
-Probeer ook een tijdschatting te maken. Hoe lang zal je met elke fase van je onderzoek bezig zijn en wat zijn de concrete \emph{deliverables} in elke fase?
+Om te achterhalen welke taalverschijnselen volwassenen met autisme als moeilijk ervaren (P2) en welke gevolgen dat heeft in communicatie en taakuitvoering (P3), voer ik een kwalitatieve behoefteanalyse uit. Ik organiseer semigestructureerde interviews of een focusgroep met minimum zes volwassenen met autisme. De gesprekken worden opgenomen (met toestemming), getranscribeerd en thematisch geanalyseerd. De bevindingen vertaal ik naar concrete requirements voor de extensie. Deliverable: een requirements-lijst met prioritering.
+
+\subsection{Fase 3: Ontwerp en implementatie (O1, O3)}
+
+Op basis van de requirements ontwikkel ik iteratief een NLP-pipeline (O1) en een browserextensie met vergelijkingsweergave (O3). De pipeline bestaat uit twee stappen: detectie van figuratieve en dubbelzinnige fragmenten, en herschrijving naar expliciete, letterlijke taal. Voor de detectie onderzoek ik een combinatie van lexicons en een taalmodel; voor de herschrijving vergelijk ik een API-model met een open-sourcemodel, rekening houdend met de beperkingen die uit de literatuur blijken. De extensie bouw ik met een webextensie-framework (Chrome/Firefox), in Python voor de pipeline en JavaScript voor de front-end. De vergelijkingsweergave biedt drie modi: naast elkaar, een schakelaar en een diff. Elke iteratie wordt getest op de geannoteerde testset. Deliverable: een werkende proof-of-concept.
+
+\subsection{Fase 4: Evaluatie (O2, O4, O5)}
+
+De evaluatie bestaat uit drie sporen. Ten eerste beoordeel ik het betekenisbehoud (O2) systematisch: per herschreven fragment vergelijken beoordelaars of de oorspronkelijke betekenis behouden blijft, aangevuld met automatische metrieken. Ten tweede voer ik een experiment uit met vooraf geselecteerde teksten (O4) bij minstens acht, bij voorkeur tien tot twaalf volwassenen met autisme. Deelnemers beantwoorden begripsvragen en voeren een taak uit; ik meet begrip, leesbaarheid en taakuitvoering, en waar mogelijk leestijd of reactietijd. Ten derde evalueer ik de gebruikservaring (O5) via taakobservatie en een afsluitend interview, met aandacht voor bruikbaarheid, duidelijkheid, betrouwbaarheid en nuttigheid. Bij een kleiner aantal deelnemers leg ik de nadruk op een kwalitatieve analyse. Deliverable: een rapport met resultaten en analyse.
+
+\subsection{Fase 5: Rapportering}
+
+In de laatste fase verwerk ik de resultaten tot een onderbouwde conclusie, ook als de effecten beperkt of wisselend blijken. Deliverable: het finale bachelorproefverslag.
+
+\subsection{Tijdschatting en deliverables}
+
+\begin{table}[h]
+    \centering
+    \small
+    \begin{tabular}{@{}p{0.38\columnwidth}p{0.17\columnwidth}p{0.38\columnwidth}@{}}
+        \toprule
+        Fase & Duur & Deliverable \\
+        \midrule
+        1. Literatuur en corpus & 3 weken & Geannoteerde testset, toolvergelijking \\
+        2. Behoefteanalyse & 3 weken & Requirements-lijst \\
+        3. Ontwerp en implementatie & 8 weken & Werkend proof-of-concept \\
+        4. Evaluatie & 4 weken & Resultaten en analyse \\
+        5. Rapportering & 3 weken & Finaal verslag \\
+        \bottomrule
+    \end{tabular}
+    \caption{Tijdschatting per fase met deliverables.}
+    \label{tab:tijdsplanning}
+\end{table}
 
 %---------- Verwachte resultaten ----------------------------------------------
 \section{Verwacht resultaat, conclusie}%
