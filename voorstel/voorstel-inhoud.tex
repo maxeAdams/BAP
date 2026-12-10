@@ -73,43 +73,216 @@ Dit onderzoek is een proof-of-concept met een iteratief ontwikkeltraject en een 
 
 \subsection{Fase 1: Literatuurstudie en corpusanalyse (P1, P4)}
 
-Om de soorten figuratieve, indirecte en dubbelzinnige taal in Nederlandse teksten in kaart te brengen (P1), combineer ik de literatuurstudie met een corpusanalyse. Ik verzamel een representatieve set Nederlandstalige teksten uit de Vlaamse context: werkmails, schoolmails, lesmateriaal en administratieve brieven. Die teksten codeer ik per taalverschijnsel (idioom, metafoor, ironie, overdrijving, indirect verzoek, dubbelzinnigheid). Het resultaat is een geannoteerde voorbeeldset die zowel als ontwerpbasis als als testmateriaal dient.
+Om de soorten figuratieve, indirecte en dubbelzinnige taal in
+Nederlandse teksten in kaart te brengen (P1), wordt de
+literatuurstudie gecombineerd met een corpusanalyse. Hiervoor
+wordt een gerichte verzameling samengesteld van ongeveer 20 tot
+30 Nederlandstalige voorbeeldteksten uit verschillende contexten,
+waaronder werkmails, schoolmails, lesmateriaal en administratieve
+brieven. De verzameling bestaat bij voorkeur uit fictieve teksten
+of geanonimiseerde voorbeelden, zodat onnodige verwerking van
+persoonsgegevens en vertrouwelijke informatie wordt vermeden.
 
-Voor P4 vergelijk ik bestaande hulpmiddelen, met Open Book als dichtstbijzijnde referentie, op functionaliteit en aansluiting bij de Nederlandse context. Deliverable: een geannoteerde testset en een vergelijkingstabel van bestaande tools.
+Uit deze teksten worden fragmenten geselecteerd waarin mogelijk
+sprake is van figuratieve, indirecte of dubbelzinnige taal. De
+fragmenten worden gecodeerd volgens vooraf bepaalde categorieën:
+idiomen, metaforen, ironie, overdrijving, indirecte verzoeken en
+dubbelzinnige formuleringen. Per categorie wordt een omschrijving
+opgesteld die verduidelijkt welke kenmerken bij de classificatie
+worden gehanteerd. Bij de beoordeling wordt rekening gehouden met
+de context, aangezien een formulering niet altijd op zichzelf
+als figuurlijk of dubbelzinnig kan worden beschouwd.
+
+Voor deelvraag P4 worden bestaande hulpmiddelen vergeleken, met
+Open Book als belangrijkste referentie. De vergelijking richt zich
+op de aangeboden functionaliteiten en de mate waarin deze
+aansluiten bij de geïdentificeerde behoeften binnen een
+Nederlandstalige context.
+
+Deliverable: een geannoteerde verzameling voorbeeldteksten,
+een overzicht van de gebruikte taalcategorieën en een
+vergelijking van bestaande hulpmiddelen.
+
 
 \subsection{Fase 2: Behoefteanalyse bij de doelgroep (P2, P3)}
 
-Om te achterhalen welke taalverschijnselen volwassenen met autisme als moeilijk ervaren (P2) en welke gevolgen dat heeft in communicatie en taakuitvoering (P3), voer ik een kwalitatieve behoefteanalyse uit. Ik organiseer semigestructureerde interviews of een focusgroep met minimum zes volwassenen met autisme. De gesprekken worden opgenomen (met toestemming), getranscribeerd en thematisch geanalyseerd. De bevindingen vertaal ik naar concrete requirements voor de extensie. Deliverable: een requirements-lijst met prioritering.
+Om te achterhalen welke taalverschijnselen volwassenen met autisme
+als moeilijk ervaren (P2) en welke gevolgen dit heeft voor hun
+dagelijkse communicatie en taakuitvoering (P3), wordt een
+kwalitatieve behoefteanalyse uitgevoerd aan de hand van een
+online bevraging via Microsoft Forms. Er wordt gestreefd naar
+minstens zes deelnemers: volwassenen met autisme die in hun
+dagelijks leven Nederlandstalige teksten lezen, bijvoorbeeld als
+student of werknemer.
+
+De bevraging bestaat voornamelijk uit open vragen over situaties
+waarin deelnemers figuratieve, indirecte of dubbelzinnige
+formuleringen moeilijk begrijpen. Daarnaast wordt gepeild naar
+de mogelijke gevolgen van dergelijke situaties en naar de
+ondersteuning die deelnemers hierbij nuttig zouden vinden.
+Deelnemers kunnen de vragen zelfstandig en op hun eigen tempo
+invullen.
+
+De antwoorden worden thematisch geanalyseerd. Terugkerende
+ervaringen, moeilijkheden en ondersteuningsbehoeften worden
+gegroepeerd en vertaald naar concrete functionele en
+gebruikersvereisten voor de browserextensie. De deelname is
+vrijwillig. De antwoorden worden vertrouwelijk verwerkt en er
+worden geen onnodige persoonsgegevens verzameld.
+
+Deliverable: een thematische analyse van de antwoorden en een
+geprioriteerde lijst met requirements voor de browserextensie.
 
 \subsection{Fase 3: Ontwerp en implementatie (O1, O3)}
 
-Op basis van de requirements ontwikkel ik iteratief een NLP-pipeline (O1) en een browserextensie met vergelijkingsweergave (O3). De pipeline bestaat uit twee stappen: detectie van figuratieve en dubbelzinnige fragmenten, en herschrijving naar expliciete, letterlijke taal. Voor de detectie onderzoek ik een combinatie van lexicons en een taalmodel; voor de herschrijving vergelijk ik een API-model met een open-sourcemodel, rekening houdend met de beperkingen die uit de literatuur blijken. De extensie bouw ik met een webextensie-framework (Chrome/Firefox), in Python voor de pipeline en JavaScript voor de front-end. De vergelijkingsweergave biedt drie modi: naast elkaar, een schakelaar en een diff. Elke iteratie wordt getest op de geannoteerde testset. Deliverable: een werkende proof-of-concept.
+Op basis van de literatuurstudie, corpusanalyse en behoefteanalyse
+worden een NLP-pipeline (O1) en een browserextensie (O3)
+iteratief ontworpen en ontwikkeld. De NLP-pipeline bestaat uit
+twee hoofdstappen: het detecteren van figuratieve en
+dubbelzinnige fragmenten en het herschrijven ervan naar
+expliciete, letterlijke taal.
+
+Voor de detectie wordt een combinatie van lexicons en een
+taalmodel onderzocht. Voor de herschrijving wordt op beperkte
+schaal een API-model vergeleken met een open-sourcemodel, om
+na te gaan welke aanpak het meest geschikt is voor dit onderzoek.
+Bij deze vergelijking wordt rekening gehouden met de kwaliteit
+van de detectie, de duidelijkheid van de herschrijving en het
+behoud van de oorspronkelijke betekenis.
+
+De browserextensie wordt in eerste instantie ontwikkeld voor
+Google Chrome. De NLP-pipeline wordt geïmplementeerd in Python,
+terwijl de gebruikersinterface gebruikmaakt van JavaScript.
+De oorspronkelijke tekst blijft steeds beschikbaar, zodat
+gebruikers de herschreven versie met de brontekst kunnen
+vergelijken en zelf kunnen beoordelen of de aanpassing correct
+is.
+
+De vergelijkingsweergave voorziet drie mogelijke modi:
+een weergave naast elkaar, een schakelaar tussen beide versies
+en een diff-weergave die de wijzigingen markeert. Minstens één
+volledig werkende vergelijkingsmodus behoort tot de minimale
+doelstelling. De overige modi worden gerealiseerd indien de
+beschikbare tijd dit toelaat.
+
+Elke ontwikkeliteratie wordt getest aan de hand van de
+geannoteerde voorbeeldteksten. Op basis van de testresultaten
+worden fouten en tekortkomingen geïdentificeerd en waar
+mogelijk bijgestuurd.
+
+Deliverable: een werkende proof-of-concept van de NLP-pipeline
+en de Chrome-browserextensie.
 
 \subsection{Fase 4: Evaluatie (O2, O4, O5)}
 
-De evaluatie bestaat uit drie sporen. Ten eerste beoordeel ik het betekenisbehoud (O2) systematisch: per herschreven fragment vergelijken beoordelaars of de oorspronkelijke betekenis behouden blijft, aangevuld met automatische metrieken. Ten tweede voer ik een experiment uit met vooraf geselecteerde teksten (O4) bij minstens acht, bij voorkeur tien tot twaalf volwassenen met autisme. Deelnemers beantwoorden begripsvragen en voeren een taak uit; ik meet begrip, leesbaarheid en taakuitvoering, en waar mogelijk leestijd of reactietijd. Ten derde evalueer ik de gebruikservaring (O5) via taakobservatie en een afsluitend interview, met aandacht voor bruikbaarheid, duidelijkheid, betrouwbaarheid en nuttigheid. Bij een kleiner aantal deelnemers leg ik de nadruk op een kwalitatieve analyse. Deliverable: een rapport met resultaten en analyse.
+De evaluatie bestaat uit drie onderdelen. Ten eerste wordt het
+betekenisbehoud van de herschreven teksten onderzocht (O2).
+Twee onafhankelijke beoordelaars vergelijken de oorspronkelijke
+fragmenten met de herschreven versies aan de hand van vooraf
+bepaalde criteria. Daarbij wordt nagegaan of de oorspronkelijke
+boodschap behouden blijft en of er geen informatie, voorwaarden
+of verwachtingen worden toegevoegd of weggelaten. Automatische
+metrieken kunnen aanvullend worden gebruikt, maar vervangen de
+menselijke beoordeling niet.
+
+Ten tweede wordt onderzocht in welke mate de browserextensie
+het tekstbegrip, de leesbaarheid en de taakuitvoering ondersteunt
+(O4). Hiervoor voeren minstens acht en bij voorkeur tien tot
+twaalf volwassenen met autisme opdrachten uit op basis van
+vooraf geselecteerde teksten. Deelnemers beantwoorden
+begripsvragen en voeren concrete opdrachten uit op basis van
+de oorspronkelijke of herschreven tekst. Waar mogelijk worden
+de resultaten van beide versies met elkaar vergeleken.
+
+Ten derde wordt de gebruikservaring onderzocht (O5). Tijdens
+de evaluatie wordt de interactie met de browserextensie
+geobserveerd. Nadien volgt een kort afsluitend interview waarin
+deelnemers hun ervaringen delen over de bruikbaarheid,
+duidelijkheid, betrouwbaarheid en nuttigheid van de extensie.
+
+De evaluatie houdt rekening met de volgende aspecten:
+\begin{itemize}
+    \item \textbf{Tekstbegrip:} antwoorden op begripsvragen na het lezen.
+    \item \textbf{Taakuitvoering:} het correct uitvoeren van een concrete opdracht op basis van de tekst.
+    \item \textbf{Leesbaarheid:} beoordeling van de tekst door de deelnemers.
+    \item \textbf{Betekenisbehoud:} vergelijking van de oorspronkelijke en herschreven teksten door twee onafhankelijke beoordelaars.
+    \item \textbf{Gebruikservaring:} taakobservatie en een afsluitend interview.
+\end{itemize}
+
+Bij een beperkt aantal deelnemers ligt de nadruk op een
+verkennende en kwalitatieve analyse. De resultaten worden
+geïnterpreteerd met aandacht voor individuele verschillen in
+taalbegrip en ondersteuningsbehoeften.
+
+Deliverable: een evaluatierapport met de resultaten en analyse
+van de verschillende evaluatieonderdelen.
 
 \subsection{Fase 5: Rapportering}
 
-In de laatste fase verwerk ik de resultaten tot een onderbouwde conclusie, ook als de effecten beperkt of wisselend blijken. Deliverable: het finale bachelorproefverslag.
+De rapportering verloopt parallel met de andere onderzoeksfasen.
+De literatuurstudie, methodologie en technische keuzes worden
+tijdens het onderzoek uitgewerkt en bijgewerkt op basis van
+nieuwe inzichten. Na de evaluatie worden de resultaten verwerkt
+in het verslag en worden de discussie en conclusie opgesteld.
 
-\subsection{Tijdschatting en deliverables}
+De conclusie beantwoordt de hoofd- en deelvragen op basis van
+de verzamelde onderzoeksresultaten. Daarbij wordt aandacht
+besteed aan de beperkingen van het onderzoek en mogelijke
+verbeteringen of uitbreidingen van de browserextensie.
 
-\begin{table}[h]
+Deliverable: het finale bachelorproefverslag.
+
+\subsection{Tijdsplanning en deliverables}
+
+De planning is afgestemd op de officiële tijdslijn van de
+bachelorproef voor academiejaar 2026--2027. De rapportering
+gebeurt parallel met de verschillende onderzoeksfasen.
+
+\begin{table}[htbp]
     \centering
     \small
-    \begin{tabular}{@{}p{0.38\columnwidth}p{0.17\columnwidth}p{0.38\columnwidth}@{}}
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.2}
+    
+    \begin{tabularx}{\columnwidth}{
+            @{}
+            >{\raggedright\arraybackslash}p{0.18\columnwidth}
+            >{\raggedright\arraybackslash}p{0.25\columnwidth}
+            >{\raggedright\arraybackslash}X
+            @{}
+        }
         \toprule
-        Fase & Duur & Deliverable \\
+        \textbf{Periode} & \textbf{Fase} & \textbf{Deliverable} \\
         \midrule
-        1. Literatuur en corpus & 3 weken & Geannoteerde testset, toolvergelijking \\
-        2. Behoefteanalyse & 3 weken & Requirements-lijst \\
-        3. Ontwerp en implementatie & 8 weken & Werkend proof-of-concept \\
-        4. Evaluatie & 4 weken & Resultaten en analyse \\
-        5. Rapportering & 3 weken & Finaal verslag \\
+        
+        Dec. -- jan.
+        & Onderzoeksvoorstel
+        & Goedgekeurd onderzoeksvoorstel en eventuele co-promotor \\
+        
+        Jan. -- feb.
+        & Literatuur en behoefteanalyse
+        & Literatuurstudie, geannoteerde voorbeeldteksten en requirements-lijst \\
+        
+        Maart
+        & Ontwerp en implementatie
+        & Eerste werkende versie van de NLP-pipeline en browserextensie \\
+        
+        April
+        & Implementatie en evaluatie
+        & Werkende proof-of-concept en evaluatieresultaten \\
+        
+        Eind april -- 3 mei
+        & Rapportering
+        & Volledige finale draft van de bachelorproef \\
+        
+        4 -- 28 mei
+        & Eindredactie
+        & Definitieve bachelorproef en voorbereiding van de verdediging \\
+        
         \bottomrule
-    \end{tabular}
-    \caption{Tijdschatting per fase met deliverables.}
+    \end{tabularx}
+    
+    \caption{Tijdsplanning en deliverables van de bachelorproef.}
     \label{tab:tijdsplanning}
 \end{table}
 
