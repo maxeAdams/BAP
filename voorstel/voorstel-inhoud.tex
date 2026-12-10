@@ -43,7 +43,9 @@ Dagelijkse communicatie bevat veel figuratieve, indirecte en dubbelzinnige formu
 \paragraph{Deelvragen oplossingsdomein}
 \begin{deelO}
     \begin{enumerate}
-        \item Hoe kan een NLP-pipeline figuratieve en dubbelzinnige fragmenten in Nederlandse teksten detecteren en herschrijven naar letterlijke taal?
+        \item Hoe kan een NLP-pipeline figuratieve, indirecte en
+        dubbelzinnige fragmenten in Nederlandse teksten detecteren en
+        herschrijven naar expliciete en letterlijke taal?
         \item In welke mate behoudt de herschreven tekst de oorspronkelijke betekenis?
         \item Hoe kunnen gebruikers origineel en herschrijving vergelijken om de herschrijving zelf te beoordelen?
         \item In welke mate beïnvloedt de extensie het begrip, de leesbaarheid en de taakuitvoering bij vooraf geselecteerde teksten?
@@ -64,9 +66,15 @@ Het eindresultaat is een proof-of-concept van een browserextensie met detectie, 
 
 Figuurlijke taal bestaat onder meer uit idiomen, metaforen, ironie en overdrijving. Wat deze concepten gemeen hebben, is dat de bedoelde betekenis niet rechtstreeks uit de letterlijke woorden volgt en vaak een inferentie op basis van de context vraagt \autocite{VulchanovaVulchanov2022}. Een meta-analyse van \textcite{Kalandadze2018} toont voor metaforen gemiddeld medium tot grote groepsverschillen (Hedges' g = -0,72) tussen personen met en zonder autisme, maar benadrukt de heterogeniteit tussen studies. Een deel van die variatie hangt samen met taalvaardigheid en met het taakformaat: bij vergelijkbare taalvaardigheid verdwijnen de verschillen in verschillende studies grotendeels \autocite{Kalandadze2018,OShea2026}. Het probleem is dus niet universeel, maar speelt bij sommige personen in bepaalde situaties.
 
-Ook als het eindantwoord correct is, kan de verwerking meer inspanning vragen. In een eyetrackingstudie met 18 volwassenen met autisme en 22 controles begrepen beide groepen nieuwe metaforen even nauwkeurig, maar de groep met autisme reageerde ongeveer 800 ms trager en bleef langer naar de letterlijke afbeelding kijken, wat wijst op moeite om de letterlijke lezing los te laten \autocite{OShea2026}. Dat pleit ervoor om in dit onderzoek naast begripsscores ook leestijd of reactietijd te meten. Daarnaast bleken bij kinderen en jongvolwassenen met hoogfunctionerend autisme culturele idiomen moeilijker dan idiomen die op lichamelijke ervaring steunen, en speelde de presentatiemodaliteit mee \autocite{Chahboun2016}. Dat is een argument om de testteksten te variëren in type figuurlijke taal.
+Ook als het eindantwoord correct is, kan de verwerking meer inspanning vragen. In een eyetrackingstudie met 18 volwassenen met autisme en 22 controles begrepen beide groepen nieuwe metaforen even nauwkeurig, maar de groep met autisme reageerde ongeveer 800 ms trager en bleef langer naar de letterlijke afbeelding kijken, wat wijst op moeite om de letterlijke lezing los te laten \autocite{OShea2026}. Deze bevindingen wijzen erop dat naast de nauwkeurigheid van
+het tekstbegrip ook de verwerkingstijd een relevante
+onderzoeksgrootheid kan zijn. Daarnaast bleken bij kinderen en jongvolwassenen met hoogfunctionerend autisme culturele idiomen moeilijker dan idiomen die op lichamelijke ervaring steunen, en speelde de presentatiemodaliteit mee \autocite{Chahboun2016}. Dat is een argument om de testteksten te variëren in type figuurlijke taal.
 
-Bij het ontwerp van de interface zijn de AASPIRE-richtlijnen voor webtoegankelijkheid voor autistische gebruikers relevant \autocite{Raymaker2019}. Het onderzoek op dit domein gaat grotendeels over kinderen, jongeren of Engelstalige proefpersonen. Voor Nederlandstalige volwassenen in dagelijkse teksten zoals e-mails en administratieve brieven bleef ik geen directe evaluaties tegenkomen. Dat gat motiveert de deelvragen over het probleemdomein.
+Bij het ontwerp van de interface zijn de AASPIRE-richtlijnen voor webtoegankelijkheid voor autistische gebruikers relevant \autocite{Raymaker2019}. Het onderzoek op dit domein gaat grotendeels over kinderen, jongeren of Engelstalige proefpersonen. Voor Nederlandstalige volwassenen en dagelijkse tekstcontexten,
+zoals e-mails en administratieve brieven, werden in de
+geraadpleegde literatuur geen rechtstreekse evaluaties
+teruggevonden. Dit te kort aan kennis motiveert de deelvragen over
+het probleemdomein.
 
 \subsection{Oplossingsdomein: tekstvereenvoudiging en LLM's}
 
