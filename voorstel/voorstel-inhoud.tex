@@ -1,60 +1,67 @@
 %---------- Inleiding ---------------------------------------------------------
 
-% TODO: Is dit voorstel gebaseerd op een paper van Research Methods die je
-% vorig jaar hebt ingediend? Heb je daarbij eventueel samengewerkt met een
-% andere student?
-% Zo ja, haal dan de tekst hieronder uit commentaar en pas aan.
-
-%\paragraph{Opmerking}
-
-% Dit voorstel is gebaseerd op het onderzoeksvoorstel dat werd geschreven in het
-% kader van het vak Research Methods dat ik (vorig/dit) academiejaar heb
-% uitgewerkt (met medesturent VOORNAAM NAAM als mede-auteur).
-% 
-
 \section{Inleiding}%
 \label{sec:inleiding}
 
-Waarover zal je bachelorproef gaan? Introduceer het thema en zorg dat volgende zaken zeker duidelijk aanwezig zijn:
+Dagelijkse communicatie bevat veel figuratieve, indirecte en dubbelzinnige formuleringen \autocite{Vulchanova2019}. Voor sommige volwassenen met autisme vormen die een drempel \autocite{Kalandadze2018}: de bedoelde boodschap blijkt niet rechtstreeks uit de letterlijke woorden, wat kan leiden tot misverstanden, extra verwerkingstijd en fouten bij taken. Dit onderzoek richt zich op Nederlandstalige teksten in een Vlaamse context en op het explicieter maken van de boodschap, niet op het algemeen vereenvoudigen van tekst.
 
-\begin{itemize}
-  \item kaderen thema
-  \item de doelgroep
-  \item de probleemstelling en (centrale) onderzoeksvraag
-  \item de onderzoeksdoelstelling
-\end{itemize}
+\paragraph{Doelgroep} Volwassenen met autisme die in hun dagelijks leven Nederlandstalige teksten lezen, bv.\ als student of werknemer.
 
-Denk er aan: een typische bachelorproef is \textit{toegepast onderzoek}, wat betekent dat je start vanuit een concrete probleemsituatie in bedrijfscontext, een \textbf{casus}. Het is belangrijk om je onderwerp goed af te bakenen: je gaat voor die \textit{ene specifieke probleemsituatie} op zoek naar een goede oplossing, op basis van de huidige kennis in het vakgebied.
 
-De doelgroep moet ook concreet en duidelijk zijn, dus geen algemene of vaag gedefinieerde groepen zoals \emph{bedrijven}, \emph{developers}, \emph{Vlamingen}, enz. Je richt je in elk geval op it-professionals, een bachelorproef is geen populariserende tekst. Eén specifiek bedrijf (die te maken hebben met een concrete probleemsituatie) is dus beter dan \emph{bedrijven} in het algemeen.
+\begin{probleemstelling}
+    Een volwassene met autisme ontvangt een e-mail van een docent of leidinggevende met een indirect verzoek, bv.\ ``Als je even tijd hebt, kijk je er nog eens naar?''. Het is niet duidelijk of er iets verwacht wordt, wat precies en tegen wanneer. Zulke formuleringen komen voor in werkmails, schoolmails en administratieve brieven. Bestaande hulpmiddelen, zoals het Engels-, Spaans- en Bulgaarstalige Open Book \autocite{CergaPashoja2019}, richten zich niet specifiek op het herkennen en letterlijk herschrijven van zulke passages in het Nederlands.
+\end{probleemstelling}
 
-Formuleer duidelijk de onderzoeksvraag! De begeleiders lezen nog steeds te veel voorstellen waarin we geen onderzoeksvraag terugvinden.
+\subsection{Onderzoeksvraag}
+\begin{hoofdvraag}
+    In welke mate ondersteunt een NLP-gebaseerde browserextensie, die figuratieve en dubbelzinnige passages in Nederlandse teksten herschrijft naar expliciete en letterlijke taal, het begrip en de gebruikservaring van volwassenen met autisme?
+\end{hoofdvraag}
 
-Schrijf ook iets over de doelstelling. Wat zie je als het concrete eindresultaat van je onderzoek, naast de uitgeschreven scriptie? Is het een proof-of-concept, een rapport met aanbevelingen, \ldots Met welk eindresultaat kan je je bachelorproef als een succes beschouwen?
+\begin{deelP}
+    \begin{enumerate}
+        \item Welke soorten figuratieve, indirecte of dubbelzinnige taal komen voor in Nederlandse e-mails, werkcommunicatie, lesmateriaal en administratieve documenten?
+        \item Welke taalverschijnselen ervaren volwassenen met autisme als moeilijk of dubbelzinnig in hun dagelijkse teksten?
+        \item Welke gevolgen ondervinden zij hiervan in communicatie en taakuitvoering?
+        \item Welke functionaliteiten bieden bestaande hulpmiddelen, en hoe goed sluiten die aan bij die behoeften in het Nederlands?
+    \end{enumerate}
+\end{deelP}
+
+\begin{deelO}
+    \begin{enumerate}
+        \item Hoe kan een NLP-pipeline figuratieve en dubbelzinnige fragmenten in Nederlandse teksten detecteren en herschrijven naar letterlijke taal?
+        \item In welke mate behoudt de herschreven tekst de oorspronkelijke betekenis?
+        \item Hoe kunnen gebruikers origineel en herschrijving vergelijken om de herschrijving zelf te beoordelen?
+        \item In welke mate beïnvloedt de extensie het begrip, de leesbaarheid en de taakuitvoering bij vooraf geselecteerde teksten?
+        \item Hoe ervaren volwassenen met autisme de bruikbaarheid, duidelijkheid, betrouwbaarheid en nuttigheid van de extensie?
+    \end{enumerate}
+\end{deelO}
+
+\subsection{Onderzoeksdoelstelling}
+Het eindresultaat is een proof-of-concept van een browserextensie met detectie, herschrijving, toelichting en een vergelijkingsweergave (naast elkaar, schakelaar en diff), samen met een evaluatie bij de doelgroep. De bachelorproef is geslaagd als (1) de pipeline aantoonbaar werkt op een vooraf bepaalde set testteksten, (2) het betekenisbehoud systematisch is beoordeeld en (3) de effecten op begrip, taakuitvoering en gebruikservaring onderbouwd gerapporteerd zijn, ook als die beperkt of wisselend blijken.
+
 
 %---------- Stand van zaken ---------------------------------------------------
 
 \section{Literatuurstudie}%
 \label{sec:literatuurstudie}
 
-Hier beschrijf je de \emph{state-of-the-art} rondom je gekozen onderzoeksdomein, d.w.z.\ een inleidende, doorlopende tekst over het onderzoeksdomein van je bachelorproef. Je steunt daarbij heel sterk op de professionele \emph{vakliteratuur}, en niet zozeer op populariserende teksten voor een breed publiek. Wat is de huidige stand van zaken in dit domein, en wat zijn nog eventuele open vragen (die misschien de aanleiding waren tot je onderzoeksvraag!)?
+\subsection{Probleemdomein: figuurlijke taal en autisme}
 
-Je mag de titel van deze sectie ook aanpassen (literatuurstudie, stand van zaken, enz.). Zijn er al gelijkaardige onderzoeken gevoerd? Wat concluderen ze? Wat is het verschil met jouw onderzoek?
+Figuurlijke taal omvat onder meer idiomen, metaforen, ironie en overdrijving. Wat deze vormen gemeen hebben, is dat de bedoelde betekenis niet rechtstreeks uit de letterlijke woorden volgt en vaak een inferentie op basis van de context vraagt \autocite{VulchanovaVulchanov2022}. Een meta-analyse van \textcite{Kalandadze2018} toont gemiddeld medium tot grote groepsverschillen in het begrijpen van metaforen tussen personen met en zonder autisme, maar benadrukt de heterogeniteit tussen studies. Een deel van die variatie hangt samen met taalvaardigheid en met het taakformaat: bij vergelijkbare taalvaardigheid verdwijnen de verschillen in verschillende studies grotendeels \autocite{OShea2026}. Het probleem is dus niet universeel, maar speelt bij sommige personen in bepaalde situaties.
 
-Verwijs bij elke introductie van een term of bewering over het domein naar de vakliteratuur, bijvoorbeeld~\autocite{Hykes2013}! Denk zeker goed na welke werken je refereert en waarom.
+Ook als het eindantwoord correct is, kan de verwerking meer inspanning vragen. In een eyetrackingstudie met 18 volwassenen met autisme en 22 controles begrepen beide groepen nieuwe metaforen even nauwkeurig, maar de groep met autisme reageerde ongeveer 800 ms trager en bleef langer naar de letterlijke afbeelding kijken, wat wijst op moeite om de letterlijke lezing los te laten \autocite{OShea2026}. Dat pleit ervoor om in dit onderzoek naast begripsscores ook leestijd of reactietijd te meten. Daarnaast bleken bij jongeren met hoogfunctionerend autisme culturele idiomen moeilijker dan idiomen die op lichamelijke ervaring steunen, en speelde de presentatiemodaliteit mee \autocite{Chahboun2016}. Dat is een argument om de testteksten te variëren in type figuurlijke taal.
 
-Draag zorg voor correcte literatuurverwijzingen! Een bronvermelding hoort thuis \emph{binnen} de zin waar je je op die bron baseert, dus niet er buiten! Maak meteen een verwijzing als je gebruik maakt van een bron. Doe dit dus \emph{niet} aan het einde van een lange paragraaf. Baseer nooit teveel aansluitende tekst op eenzelfde bron.
+Bij het ontwerp van de interface zijn de AASPIRE-richtlijnen voor webtoegankelijkheid voor autistische gebruikers relevant \autocite{Raymaker2019}. Het onderzoek op dit domein gaat grotendeels over kinderen, jongeren of Engelstalige proefpersonen. Voor Nederlandstalige volwassenen in dagelijkse teksten zoals e-mails en administratieve brieven bleef ik geen directe evaluaties tegenkomen. Dat gat motiveert de deelvragen over het probleemdomein.
 
-Als je informatie over bronnen verzamelt in JabRef, zorg er dan voor dat alle nodige info aanwezig is om de bron terug te vinden (zoals uitvoerig besproken in de lessen Research Methods).
+\subsection{Oplossingsdomein: tekstvereenvoudiging en LLM's}
 
-% Voor literatuurverwijzingen zijn er twee belangrijke commando's:
-% \autocite{KEY} => (Auteur, jaartal) Gebruik dit als de naam van de auteur
-%   geen onderdeel is van de zin.
-% \textcite{KEY} => Auteur (jaartal)  Gebruik dit als de auteursnaam wel een
-%   functie heeft in de zin (bv. ``Uit onderzoek door Doll & Hill (1954) bleek
-%   ...'')
+\textcite{Stajner2021} geven een overzicht van automatische tekstvereenvoudiging voor maatschappelijk nut en wijzen op uitdagingen zoals betekenisbehoud en evaluatie. Voor autisme is Open Book, ontwikkeld in het FIRST-project, het dichtstbijzijnde voorbeeld: een NLP-tool die onder meer idiomen en gelexicaliseerde metaforen vervangt door een eenvoudiger woord of verklaart, en lange zinnen opsplitst \autocite{CergaPashoja2019}. In een crossoverstudie met 243 deelnemers met hoogfunctionerend autisme in het Verenigd Koninkrijk, Spanje en Bulgarije scoorden deelnemers hoger op begripsvragen bij vereenvoudigde teksten (gemiddeld 11,2 tegenover 10,0, effectgrootte 0,3) en beoordeelden ze die teksten als makkelijker \autocite{CergaPashoja2019}. Open Book bestond enkel in het Engels, Spaans en Bulgaars, niet in het Nederlands \autocite{CergaPashoja2019}.
 
-Je mag deze sectie nog verder onderverdelen in subsecties als dit de structuur van de tekst kan verduidelijken.
+Voor het Nederlands bestaan automatisch gegenereerde trainingsdata voor idiomendetectie \autocite{Tedeschi2022}, maar de handmatig gecontroleerde evaluatieset ontbreekt voor deze taal. Taalmodellen blijken bovendien idiomen vaak niet consistent te interpreteren wanneer de betekenis van de context afhangt, al werd dit enkel voor het Engels onderzocht \autocite{Mi2025}. Voor Nederlandse tekstvereenvoudiging met ChatGPT vonden \textcite{DeTermIt2024} in een gerandomiseerde studie met 72 deelnemers meer dan 20\% hogere begrijpelijkheidsscores bij overheidsbrieven, terwijl automatische metrieken de kwaliteit slecht weergaven. Open-source-LLM's met N-shot learning presteerden voor Nederlandse teksten voor leerlingen daarentegen bijna op kansniveau \autocite{CLIN2025}. Dat rechtvaardigt een zorgvuldige modelkeuze, menselijke evaluatie en een controle op betekenisbehoud.
+
+\subsection{Afbakening van de eigen bijdrage}
+
+Dit onderzoek combineert die lijnen: Nederlandstalige detectie en letterlijke herschrijving van figuurlijke en dubbelzinnige passages, een vergelijkingsweergave met het origineel, en een evaluatie met volwassenen met autisme.
 
 %---------- Methodologie ------------------------------------------------------
 \section{Methodologie}%
